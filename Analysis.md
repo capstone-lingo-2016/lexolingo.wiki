@@ -1,1 +1,0 @@
-Analysis of projects a priori
