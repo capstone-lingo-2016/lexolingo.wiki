@@ -110,7 +110,7 @@ OPEN FLUENCY:
         Very nice UI, but needs to be more intuitive.
 
 Potential issues:
-    - The project is written in Grails version 2.3.7. The latest version is 3.6. The team must resolve whether it is possible/convenient to migrate the open fluency project to the 3.6 version.
+    - The project is written in Grails version 2.3.7. The latest version is 3.1.1. The team must resolve whether it is possible/convenient to migrate the open fluency project to the 3.1.1 version.
     - Some unit tests are not passing, which may entail some debugging.
 
 
@@ -179,8 +179,6 @@ Design and Extensibility:
 Potential issues:
     Requires a gmail account in order to register for the application.
     The toolset may create some configuration issues during development.
-
-
 
 
 
