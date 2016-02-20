@@ -63,10 +63,10 @@ The choice will be made based on the following factors:
 
 ## TEST PLAN:
 ----------
-    [something here...   ]
 
-
-
+Usability Testing
+Unit and Integration Testing
+System and Performance Testing
 
 
 
