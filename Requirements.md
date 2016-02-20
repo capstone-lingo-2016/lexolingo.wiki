@@ -238,13 +238,12 @@ The team decides to use Open-Fluency as a platform for integrating all Applicati
 
 
 
-
 PROPOSED TECHNOLOGY STACK AND VERSIONS:
 ---------------------------------------
-   [something here...   ]
-
-
-
+    Grails 2.x
+    Java 1.7
+    MySQL 5.x(production backend)
+    Anki card format for imports
 
 
 
