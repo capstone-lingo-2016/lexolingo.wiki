@@ -1,5 +1,4 @@
 # LANGUAGE LEARNING TEAM:
------------------------
 
 Project: Lexolingo:
 
@@ -8,7 +7,6 @@ members: Phoebe Miller, Mathew Silva, Adarsh Binani, Daniel French, Antonio Reca
 
 
 ## SPECIFICATIONS:
----------------
 
 Goals:
 -- Primary: 
@@ -22,7 +20,6 @@ Goals:
 
 
 ## Special Requirements:
---------------------
 1) flashcards should have images and audio: 
     Anki supports pictures and audio and deck editing by student
     see: https://ankiweb.net/shared/info/1217051330 for format
@@ -33,13 +30,34 @@ Goals:
     LingoLearn uses fixed lists of alternate Kanji
 
 3) Dictionary -
-    [ TBD by upon client approval ]
+    A popup dictionary activated by clicks on individual words in the flashcard.
 
-4) Direct import of anki decks into the system.
+## Base system
 
-5) Cool feature: 
-    [ TBD by upon client approval ]
+### Data Source
+#### External imports
+    Direct import of anki decks into the system using a converter.
+    Load from a flat file - 2/3 columns (csv)
+    Keep Track of flashcard source (for tracking - comment?)
 
+#### Local Storage
+    Instructor can create and edit the decks and the cards
+    Students can create and edit own decks 
+
+### Student sign up
+    Students sign up and are approved by instructor 
+    Instructor send out invitations to student
+
+
+### Courses
+    Instructor designs course
+    #### Lesson
+    What to show students in the deck
+    #### Quiz
+    Automated grading for multiple choice
+    Fill in the blank and grammar quizes
+
+    #### Student Progress
 
 
 
